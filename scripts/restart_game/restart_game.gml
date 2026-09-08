@@ -6,5 +6,8 @@ function restart_game(){
 	Player_SetKr(0)
 	items.Clear()
 	Player_CustomInitialData()
-	audio_stop_all()	
+	audio_stop_all()
+	fader.alpha=0
+    fader.color=0
+	room_speed = 60
 }
