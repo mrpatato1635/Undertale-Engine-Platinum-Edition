@@ -45,9 +45,13 @@ if (global.debug == 1)
     col = make_color_hsv(ca % 255, 255, 255);
     draw_set_color(col);
     draw_text_ext_transformed(250, 5, "DEBUG MODE ", 300, 3000, 1, 1, 0);
-    draw_text_ext_transformed(510, 5, "TURN: " + string(Battle_GetTurnNumber()), 120, 160, 1, 1, 0);
-    draw_text_ext_transformed(0, 5, "SOUL.x : " + string(battle_soul.x), 300, 3000, 0.7, 0.7, 0);
-    draw_text_ext_transformed(0, 20, "SOUL.y : " + string(battle_soul.y), 300, 3000, 0.7, 0.7, 0);
+    draw_text_ext_transformed(555, 5, "TURN: " + string(Battle_GetTurnNumber()), 120, 160, 1, 1, 0);
+    draw_text_ext_transformed(0, 5, "SOUL.x : " + string(battle_soul.x), 300, 3000, 1, 1, 0);
+    draw_text_ext_transformed(0, 25, "SOUL.y : " + string(battle_soul.y), 300, 3000, 1, 1, 0);
+    if (room_speed < 100)
+    draw_text_ext_transformed(0, 45, "fps : " + string(room_speed), 120, 160, 1, 1, 0);
+    else
+    draw_text_ext_transformed(0, 45, "fps : " + string(room_speed), 120, 160, 1, 1, 0);	
     gpu_set_blendmode(bm_normal);
 	
     if (keyboard_check_pressed(ord("E")))	
@@ -84,3 +88,18 @@ if (keyboard_check(ord("B")))
         }
     }
 }
+        
+        if (keyboard_check(vk_control))
+        {
+            
+            if (keyboard_check_pressed(vk_left))
+            {
+                if (room_speed > 1)
+                    room_speed -= 1;
+            }
+            else if (keyboard_check_pressed(vk_right))
+            {
+                room_speed += 1;
+            }
+        }
+		
