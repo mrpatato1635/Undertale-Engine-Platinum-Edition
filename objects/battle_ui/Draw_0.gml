@@ -43,12 +43,12 @@ if (global.debug == 1)
     Player_SetHp(Player_GetHpMax());Player_SetKr(0);
     ca++;
     col = make_color_hsv(ca % 255, 255, 255);
-    draw_set_color(col);
-    draw_text_ext_transformed(250, 5, "DEBUG MODE ", 300, 3000, 1, 1, 0);
-    draw_text_ext_transformed(555, 5, "TURN: " + string(Battle_GetTurnNumber()), 120, 160, 1, 1, 0);
+    draw_set_color(col);	
+    draw_text_ext_transformed(565, 5, "DEBUG", 300, 3000, 1, 1, 0);
+    draw_text_ext_transformed(0, 65, "TURN: " + string(Battle_GetTurnNumber()), 120, 160, 1, 1, 0);
     draw_text_ext_transformed(0, 5, "SOUL.x : " + string(battle_soul.x), 300, 3000, 1, 1, 0);
     draw_text_ext_transformed(0, 25, "SOUL.y : " + string(battle_soul.y), 300, 3000, 1, 1, 0);
-    if (room_speed < 100)
+    if (room_speed < 60)
     draw_text_ext_transformed(0, 45, "fps : " + string(room_speed), 120, 160, 1, 1, 0);
     else
     draw_text_ext_transformed(0, 45, "fps : " + string(room_speed), 120, 160, 1, 1, 0);	
