@@ -10,5 +10,4 @@ if time == 150
 	// This Code Might End The Turn 
 	Battle_EndTurn()
 	battle_enemy_sans.body_sprite = spr_sans_body
-	alarm[0] = -1
 }

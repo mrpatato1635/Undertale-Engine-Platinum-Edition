@@ -4,7 +4,6 @@ if time == 1
 {
 	// This Is A Example Of Bone Attack
     CreateBone(520,395,56,-2,0,0,0,0,c_white,0,0,0,0,0) 
-	create_slash(320,320,20,20,c_orange,0.5)
 }
 if time == 200
 {
