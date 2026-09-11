@@ -45,13 +45,15 @@ if (global.debug == 1)
     col = make_color_hsv(ca % 255, 255, 255);
     draw_set_color(col);	
     draw_text_ext_transformed(565, 5, "DEBUG", 300, 3000, 1, 1, 0);
-    draw_text_ext_transformed(0, 65, "TURN: " + string(Battle_GetTurnNumber()), 120, 160, 1, 1, 0);
+    draw_text_ext_transformed(0, 65, "TURN : " + string(Battle_GetTurnNumber()), 120, 160, 1, 1, 0);
     draw_text_ext_transformed(0, 5, "SOUL.x : " + string(battle_soul.x), 300, 3000, 1, 1, 0);
     draw_text_ext_transformed(0, 25, "SOUL.y : " + string(battle_soul.y), 300, 3000, 1, 1, 0);
     if (room_speed < 60)
     draw_text_ext_transformed(0, 45, "fps : " + string(room_speed), 120, 160, 1, 1, 0);
     else
     draw_text_ext_transformed(0, 45, "fps : " + string(room_speed), 120, 160, 1, 1, 0);	
+	if (instance_exists(battle_turn))
+        draw_text_ext_transformed(0, 85, "Turn Time : " + string(battle_turn.time), 300, 3000, 1, 1, 0)
     gpu_set_blendmode(bm_normal);
 	
     if (keyboard_check_pressed(ord("E")))	
@@ -102,4 +104,17 @@ if (keyboard_check(ord("B")))
                 room_speed += 1;
             }
         }
+if (keyboard_check(vk_shift))
+    {
+        if (keyboard_check_pressed(vk_left))
+        {
+            Battle_SetTurnNumber(Battle_GetTurnNumber() - 1)
+            battle_enemy_sans._turn -= 1
+        }
+        else if (keyboard_check_pressed(vk_right))
+        {
+            Battle_SetTurnNumber(Battle_GetTurnNumber() + 1)
+            battle_enemy_sans._turn += 1
+        }
+    }		
 		
