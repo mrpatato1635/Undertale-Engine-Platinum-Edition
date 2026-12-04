@@ -19,7 +19,7 @@ This Project Is Based By Gamemaker Studio 2 Undertale Engine TML Somehow This En
 *   Platform Green And Purple (`battle_plate, battle_plate_bounce`)
 *   Gameover (`room_gameover`)
 *   Changeble Head Body Sweat Enemy (`sanshead, sansbody, sansheadsweat`)
-*   Sans KR (`hurter`)
+*   Custom KR System (`hurter`)
 *   Screen Flashing (`Battle_FlashOn, Battle_FlashOff`, `Battle_FlashOffWithAnimSoul`)
 
 ## Requirement
@@ -32,7 +32,6 @@ This Project Is Based By Gamemaker Studio 2 Undertale Engine TML Somehow This En
 * SB By MR
 * Platform And Blue Soul By SuWa1298
 * Gaster Blaster V2 Original By TML Modified by RTF 
-* KR By SuWa1298
 * GB Script SuWa1298
 * BlueSoulControl By Sizukani5608
 * Sans Sprite Move By Sizukani5608
