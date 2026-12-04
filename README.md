@@ -36,7 +36,7 @@ This Project Is Based By Gamemaker Studio 2 Undertale Engine TML Somehow This En
 * BlueSoulControl By Sizukani5608
 * Sans Sprite Move By Sizukani5608
 * Settings Menu By Techo
-* 10Th Anniversary Gameover By Techo
+* 10TH Anniversary Gameover By Techo
 
 ## I Have A Problem Of This Engine
 If You Having Problem Of This Engine Ask In
