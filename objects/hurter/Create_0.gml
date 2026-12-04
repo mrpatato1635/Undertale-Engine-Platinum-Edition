@@ -1,37 +1,26 @@
-if (global.noobmode == 1)
+var time = 0
+time += 1
+
+if (time == 2)
+    time = 1
+
+if (time == 1)
 {
-    if ((Player_GetHp() + Player_GetKr()) > 0)
+    if (Player_GetHp() > 1)
     {
-        if (Player_GetHp() != 1)
-        {
-            Player_Hurt(1)
-            Player_SetKr(Player_GetKr() + 1)
-        }
-        else if (Battle_GetState() != BATTLE_STATE.MENU)
-        {
-            Player_SetKr(Player_GetKr() - 1)
-        }
-        else if (Battle_GetState() == BATTLE_STATE.MENU && Player_GetKr() > 0)
-        {
-            Player_SetKr(Player_GetKr() - 1)
-        }
-    }
-}
-else if ((Player_GetHp() + Player_GetKr()) > 0)
-{
-    if (Player_GetHp() != 2)
-    {
-        Player_Hurt(2)
+        Player_Hurt(1)
         Player_SetKr(Player_GetKr() + 1)
     }
-    else if (Battle_GetState() != BATTLE_STATE.MENU)
+    else
     {
-        Player_SetKr(Player_GetKr() - 2)
+        Player_SetKr(Player_GetKr() - 1)
     }
-    else if (Battle_GetState() == BATTLE_STATE.MENU && Player_GetKr() > 0)
-    {
-        Player_SetKr(Player_GetKr() - 2)
-    }
+	
+    audio_stop_sound(snd_hurt)
+    audio_play_sound(snd_hurt, 0, false)
 }
-audio_play_sound(snd_hurt, 0, false)
-alarm[0] = 1
+
+if (global.noobmode == 0)
+    alarm[0] = 1
+else
+    alarm[0] = 2

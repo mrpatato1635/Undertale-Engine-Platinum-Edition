@@ -1,12 +1,12 @@
 {
   "$GMScript":"v1",
-  "%Name":"Kr_UnInit",
+  "%Name":"Player_HurtKr",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"Kr_UnInit",
+  "name":"Player_HurtKr",
   "parent":{
-    "name":"KR",
-    "path":"folders/Scripts/KR.yy",
+    "name":"Stat",
+    "path":"folders/Scripts/Player/Stat.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",
