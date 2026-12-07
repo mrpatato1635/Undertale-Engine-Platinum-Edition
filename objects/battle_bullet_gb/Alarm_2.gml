@@ -4,7 +4,7 @@ Anim_Create(id,"_beam_scale",ANIM_TWEEN.BACK,ANIM_EASE.OUT,0,_beam_scale_default
 
 audio_play_sound(snd_gb_release,0,0);
 
-var sid=audio_play_sound(snd_gb_release,0,0);
+var sid=audio_play_sound(snd_gb_release2,0,0);
 if scale_y <= 1.999 {
 	audio_sound_pitch(sid,1.20000000000000000000000002);	
 }else if scale_y >= 2 {

@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":48000,
   "soundFile":"snd_gb_charge.ogg",
-  "volume":0.5,
+  "volume":1.0,
 }

@@ -17,7 +17,7 @@ Lang_LoadList();
 Lang_LoadString(0);
 Lang_LoadSprite(0);
 Lang_LoadFont(0);
-
+Kr_Init()
 Item_Init();
 
 Storage_Init();

@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"Player_SetKr",
   "parent":{
-    "name":"Stat",
-    "path":"folders/Scripts/Player/Stat.yy",
+    "name":"KR",
+    "path":"folders/Scripts/KR.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",
